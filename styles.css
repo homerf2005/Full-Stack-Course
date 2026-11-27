@@ -1,0 +1,72 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/Inter-VariableFont_opsz,wght.ttf');
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+.main {
+    text-align: center;
+    display: block;
+}
+
+.personal_img {
+    width: 100px;
+    margin-left: 20px;
+    border: 2px solid #D9A15B;
+    border-radius: 16px;
+}
+
+.card {
+    font-family: 'Verdana', sans-serif;
+    color: #E5E7EB;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #123441;
+    width: 370px;
+    border: 2px solid #D9A15B;
+    border-radius: 16px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.information {
+    display: block;
+    text-align: center;
+    margin-right: 10px;
+}
+
+.information h3 {
+    color: #E8B46E;
+}
+
+.information h4 {
+    color: #D9A15B;
+}
+
+.japanflag {
+    background-color: white;
+    width: 880px;
+    height: 360px;
+    position: relative;
+}
+
+.japanseal {
+    background-color: #D50032;
+    width: 216px;
+    height: 216px;
+    border-radius: 108px;
+    margin: auto auto auto auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+body {
+    background-color: black;
+}
