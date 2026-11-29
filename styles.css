@@ -61,11 +61,12 @@
 }
 
 body {
-    background-image: url(background.jpg);
+    background-color: #F2E9E4;
+    /* background-image: url(background.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    min-height: 100vh;
+    min-height: 100vh; */
 }
 
 .Join_the_exploration h2 {
@@ -73,4 +74,26 @@ body {
     z-index: 1;
     color: white;
     font-family: 'orbitron', sans-serif;
+}
+
+.momday h1 {
+    color: #4A4E69;
+    text-shadow: 0px 0px 1px rgba(0, 0, 0, 0.3);
+}
+
+.momday h2 {
+    color: #9A8C98
+}
+
+.momday h4 {
+    color: #22223b;
+    font-family: "Happy Monkey", Geneva, Tahoma, sans-serif;
+}
+
+#mompic {
+    border-radius: 50%;
+    box-shadow: 0 4px 12px;
+    border-color: #4A4E69;
+    border-width: 5px;
+    border-style: solid;
 }
