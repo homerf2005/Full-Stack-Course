@@ -1,5 +1,7 @@
 let myNumber = 25;
-console.log(myNumber)
-let myAge = 21;
-console.log(myAge)
 document.getElementById("number").innerText = myNumber;
+document.getElementById("increase").onclick = function () {
+    myNumber++;
+    console.log(myNumber)
+    document.getElementById("number").innerText = myNumber;
+};
